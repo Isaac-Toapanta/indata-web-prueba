@@ -78,3 +78,144 @@ footer .brand-logo {
 .sensor-code {
   margin-bottom: 6px;
 }
+
+/* ==================================================
+   CARRUSELES HORIZONTALES EN TELÉFONO
+   Sensores y planes
+   ================================================== */
+
+/* Oculto en computadoras */
+.swipe-hint {
+  display: none;
+}
+
+@media (max-width: 620px) {
+
+  /* ==================================================
+     CONTENIDO DE CADA SECTOR
+     ================================================== */
+
+  .sector-content.active {
+    display: block;
+    width: 100%;
+  }
+
+  .sector-copy {
+    margin-bottom: 26px;
+  }
+
+  /* Texto que indica que se puede deslizar */
+  .swipe-hint {
+    display: block;
+    margin: 0 0 10px;
+    color: var(--text-soft);
+    font-size: 12px;
+    font-weight: 500;
+    text-align: right;
+  }
+
+  /* Color especial dentro del bloque oscuro de sensores */
+  .sector-panel .swipe-hint {
+    color: rgba(255, 255, 255, 0.58);
+  }
+
+  /* ==================================================
+     CARRUSEL DE SENSORES
+     ================================================== */
+
+  .sector-content .sensor-grid {
+    display: flex !important;
+    grid-template-columns: none;
+
+    width: 100%;
+    max-width: 100%;
+    gap: 14px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 4px 26px 18px 0;
+    margin: 0;
+
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 0;
+    scroll-behavior: smooth;
+
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+
+    scrollbar-width: none;
+    touch-action: pan-x;
+  }
+
+  /* Ocultar barra de desplazamiento en Chrome, Edge y Safari */
+  .sector-content .sensor-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .sector-content .sensor-card {
+    flex: 0 0 88%;
+    min-width: 88%;
+    max-width: 88%;
+
+    min-height: 330px;
+
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+
+  .sector-content .sensor-image {
+    height: 180px;
+  }
+
+  .sector-content .sensor-image img {
+    max-width: 210px;
+    max-height: 180px;
+    object-fit: contain;
+  }
+
+
+
+  .plans {
+    display: flex !important;
+    grid-template-columns: none;
+
+    width: 100%;
+    max-width: none;
+    gap: 16px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 16px 26px 24px 0;
+    margin: 0;
+
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 0;
+    scroll-behavior: smooth;
+
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+
+    scrollbar-width: none;
+    touch-action: pan-x;
+  }
+
+  /* Ocultar barra de desplazamiento */
+  .plans::-webkit-scrollbar {
+    display: none;
+  }
+
+  .plan {
+    flex: 0 0 88%;
+    min-width: 88%;
+    max-width: 88%;
+
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+
+  .plan--featured {
+    transform: none;
+  }
+}
