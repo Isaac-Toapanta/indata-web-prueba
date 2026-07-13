@@ -1,0 +1,80 @@
+/* LOGO DEL MENÚ */
+.site-nav .brand {
+  width: 130px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.site-nav .brand-logo {
+  display: block;
+  width: 125px !important;
+  height: 42px !important;
+  max-width: 125px !important;
+  max-height: 42px !important;
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* LOGO DEL FOOTER */
+footer .brand {
+  width: 150px;
+  height: auto;
+}
+
+footer .brand-logo {
+  display: block;
+  width: 145px !important;
+  height: auto !important;
+  max-width: 145px !important;
+  object-fit: contain;
+}
+
+@media (max-width: 620px) {
+  .site-nav .brand {
+    width: 110px;
+    height: 44px;
+  }
+
+  .site-nav .brand-logo {
+    width: 105px !important;
+    height: 36px !important;
+    max-width: 105px !important;
+    max-height: 36px !important;
+  }
+}
+
+.sensor-card {
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.sensor-image {
+  width: 100%;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.sensor-image img {
+  width: 100%;
+  height: 100%;
+  max-width: 180px;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.sensor-card:hover .sensor-image img {
+  transform: scale(1.06);
+}
+
+.sensor-code {
+  margin-bottom: 6px;
+}
